@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive WebGL Viewer</title>
+  <script src="https://unpkg.com/webgl-utils@1.0.0/webgl-utils.js"></script>
+  <script src="https://unpkg.com/gl-matrix@2.8.1/dist/gl-matrix-min.js"></script>
+  <script src="viewer.js"></script>
+</head>
+
+<body>
+  <h2>Interactive WebGL Viewer (Orthographic Projection)</h2>
+
+  <canvas id="gl-canvas" width="500" height="500">
+    Your browser doesn't support HTML5 canvas.
+  </canvas>
+
+  <br><br>
+
+  <div>
+    Radius:
+    <input id="radiusSlider" type="range" min="1" max="8" value="4" step="0.1" />
+  </div>
+
+  <div>
+    Depth:
+    <input id="depthSlider" type="range" min="0.1" max="5" value="2" step="0.1" />
+  </div>
+
+</body>
+</html>
+
